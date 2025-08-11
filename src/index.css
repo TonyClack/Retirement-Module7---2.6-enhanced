@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:focus { outline: 2px solid; outline-offset: 2px; }
+.skip-link { position:absolute; left:-9999px; }
+.skip-link:focus { position: static; padding:.5rem 1rem; background:#111; color:#fff; }

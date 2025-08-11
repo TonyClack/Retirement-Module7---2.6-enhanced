@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-label="Abstract travel landscape">
+  <rect width="100%" height="100%" fill="#e5e7eb"/>
+  <circle cx="520" cy="80" r="40" fill="#facc15"/>
+  <rect y="240" width="640" height="120" fill="#a7f3d0"/>
+  <rect y="260" width="640" height="100" fill="#6ee7b7"/>
+  <path d="M0,260 C80,220 160,300 240,260 C320,220 400,300 480,260 C560,220 640,300 640,300 L640,360 L0,360 Z" fill="#34d399"/>
+</svg>
